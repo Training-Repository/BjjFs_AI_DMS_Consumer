@@ -175,7 +175,7 @@ Here is what I want to change:
 - [The tone issue — e.g., "it sounds too formal for a morning huddle"]
 
 Please rewrite the prompt with these corrections.
-Keep the same structure (Role / Task / Context / Format / Tone) but fix the parts I've described.
+Keep the same structure (Role, Task, Context, Constraints, Output format, Tone) but fix the parts I've described.
 ```
 
 ---
